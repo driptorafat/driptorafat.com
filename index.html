@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rafat Khan</title>
+  <meta name="description" content="Rafat Khan: export manager in Dhaka, builder of small business tools, and photographer." />
+  <meta property="og:title" content="Rafat Khan" />
+  <meta property="og:description" content="Export work, software tools and photography from Dhaka, Bangladesh." />
+  <meta property="og:url" content="https://driptorafat.com" />
+  <meta property="og:image" content="https://driptorafat.com/images/photos/great-wall-watchtower.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23111'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%23f2c14e' font-family='Georgia,serif'>R</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="brand" id="brand"></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#photography">Photography</a>
+      <a href="#experience">Experience</a>
+      <a href="#more">More</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow" id="heroEyebrow"></p>
+      <h1 id="heroTitle"></h1>
+      <p class="lead" id="heroLead"></p>
+      <div class="hero-links" id="heroLinks"></div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="about-photo" id="aboutPhoto"></div>
+      <div>
+        <h2>About</h2>
+        <div id="aboutText"></div>
+        <ul class="skills" id="skills"></ul>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head">
+        <h2>Selected Work</h2>
+        <p>My export work, and the tools I built around it.</p>
+      </div>
+      <div class="work-grid" id="workGrid"></div>
+    </section>
+
+    <section id="photography" class="section">
+      <div class="section-head">
+        <h2>Photography</h2>
+        <p>From the Great Wall to weaving yards in Bangladesh.</p>
+      </div>
+      <div class="filters" id="photoFilters"></div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-head">
+        <h2>Experience &amp; Education</h2>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section id="more" class="section">
+      <div class="section-head">
+        <h2>Also</h2>
+        <p>Training and things I'm learning.</p>
+      </div>
+      <div class="more-grid" id="moreGrid"></div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Let's talk</h2>
+      <p id="contactText"></p>
+      <a class="btn" id="contactEmail"></a>
+      <div class="socials" id="socials"></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Close">×</button>
+    <button class="lb-prev" aria-label="Previous">‹</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <button class="lb-next" aria-label="Next">›</button>
+  </div>
+
+  <!-- সব লেখা/ছবি/লিংক এই একটা ফাইলেই বদলাবেন -->
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
